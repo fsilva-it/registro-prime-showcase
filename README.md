@@ -1,11 +1,32 @@
 # Registro Prime
 
-Sistema de trabalho para operações de registro civil.
+**Registro de nascimento com formulário, livro em uso e atos gravados na mesma tela.**
+
+## O projeto
+
+Sistema de trabalho para operações de registro civil. O escrivão preenche o formulário vendo, ao lado, o livro aberto e os atos já gravados — sem alternar entre telas. A demonstração roda dois cartórios fictícios (A e B) com temas claro e escuro.
+
+## Destaques
+
+- **1 tela, 3 contextos:** formulário de nascimento, livro em uso e atos gravados
+- Dois cartórios fictícios com livros independentes
+- Numeração automática de matrícula conforme o livro aberto
+- Exportação no formato do sistema oficial (demonstração)
+- Temas claro e escuro
+
+## Stack
+
+TypeScript · React · PostgreSQL/RLS
+
+## Capturas
 
 ![Tela de trabalho com dados fictícios](images/tela.png)
 
-A tela de demonstração reúne o formulário de nascimento, o livro em uso e os registros já gravados em um cartório fictício.
+## Veja mais
+
+- [Página do projeto](https://fernandosousa.dev/projetos/registro-prime/) — demonstração navegável com telas e dados fictícios
+- Portfólio: [fernandosousa.dev](https://fernandosousa.dev)
+
+---
 
 *Demonstração com dados fictícios.*
-
-[Ver no portfólio](https://fernandosousa.dev/#projetos)
