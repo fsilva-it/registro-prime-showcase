@@ -1,5 +1,7 @@
 # Registro Prime
 
+> **Work in progress** — projeto em desenvolvimento ativo; o nome ainda não é definitivo. A demonstração abaixo usa dados fictícios.
+
 **Registro de nascimento com formulário, livro em uso e atos gravados na mesma tela.**
 
 ## O projeto
