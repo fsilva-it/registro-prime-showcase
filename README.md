@@ -2,7 +2,7 @@
 
 > **Work in progress** — projeto em desenvolvimento ativo; o nome ainda não é definitivo. A demonstração abaixo usa dados fictícios.
 
-**Registro de nascimento com formulário, livro em uso e atos gravados na mesma tela.**
+**A mesa de trabalho do registro civil: ficha do assento, livros dos sete tipos, pendências e prazos — e a regra de negócio no banco, não na tela.**
 
 ## O projeto
 
